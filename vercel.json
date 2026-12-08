@@ -1,7 +1,48 @@
 {
   "cleanUrls": true,
   "headers": [
-    { "source": "/media/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
-    { "source": "/img/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+    {
+      "source": "/media/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "muse.islandcompany.space"
+        }
+      ],
+      "destination": "/muse"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/muse",
+      "has": [
+        {
+          "type": "host",
+          "value": "food.islandcompany.space"
+        }
+      ],
+      "destination": "https://muse.islandcompany.space/",
+      "permanent": false
+    }
   ]
 }
