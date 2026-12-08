@@ -20,7 +20,7 @@
       ]
     }
   ],
-  "rewrites": [
+  "redirects": [
     {
       "source": "/",
       "has": [
@@ -29,10 +29,9 @@
           "value": "muse.islandcompany.space"
         }
       ],
-      "destination": "/muse"
-    }
-  ],
-  "redirects": [
+      "destination": "/muse",
+      "permanent": false
+    },
     {
       "source": "/muse",
       "has": [
@@ -41,7 +40,7 @@
           "value": "food.islandcompany.space"
         }
       ],
-      "destination": "https://muse.islandcompany.space/",
+      "destination": "https://muse.islandcompany.space/muse",
       "permanent": false
     }
   ]
